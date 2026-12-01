@@ -1,16 +1,8 @@
 <div align="center">
 
-<img src="icon.png" width="96" alt="Spectra Wobble icon" />
-
-# Spectra Wobble
-
-**Window effects for Windows 11 — wobbly windows, genie, paper plane, burn, shatter and more.**
-**Built in Rust. Ultra-lightweight. No injection. No DLLs in other programs. No system files patched.**
+<img src="banner.png" width="100%" alt="Spectra Wobble - Window Effects for Windows 11" />
 
 [⬇ Download the latest installer](../../releases/latest) · [🇧🇷 Leia em português](README.pt-BR.md) · [🐞 Report a problem](../../issues)
-
-<!-- ⚠️ REPLACE WITH YOUR GIFS: A wobbly drag, a genie minimize, and a shatter close sell the app in 5 seconds. -->
-<!-- <img src="demo-wobble.gif" width="400" alt="Wobbly effect" /> <img src="demo-shatter.gif" width="400" alt="Shatter effect" /> -->
 
 </div>
 
