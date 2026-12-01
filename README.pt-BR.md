@@ -1,16 +1,8 @@
 <div align="center">
 
-<img src="icon.png" width="96" alt="Ícone do Spectra Wobble" />
-
-# Spectra Wobble
-
-**Efeitos de janela para o Windows 11 — janelas gelatinosas, genie, avião de papel, queimar, vidro quebrado e muito mais.**
-**Feito em Rust. Ultra-leve. Sem injeção. Sem DLLs em outros programas. Sem alterar arquivos do sistema.**
+<img src="banner.png" width="100%" alt="Spectra Wobble - Efeitos de Janela para Windows 11" />
 
 [⬇ Baixar o instalador mais recente](../../releases/latest) · [🇺🇸 Read in English](README.md) · [🐞 Relatar um problema](../../issues)
-
-<!-- ⚠️ SUBSTITUA PELOS SEUS GIFS: Arrastar com wobbly, minimizar com genie e fechar com vidro vendem o app em 5 segundos. -->
-<!-- <img src="demo-wobble.gif" width="400" alt="Efeito Wobbly" /> <img src="demo-shatter.gif" width="400" alt="Efeito Vidro Quebrado" /> -->
 
 </div>
 
